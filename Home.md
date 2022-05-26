@@ -1,2 +1,1 @@
-Welcome to the TrabajoGrupal-1 wiki!
-![Esta es una imagen de ejemplo](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.utpl.edu.ec%2Fes%2Fimagen&psig=AOvVaw1ybZ2Y2uOkC5pxMu6dk7Bs&ust=1653683466683000&source=images&cd=vfe&ved=0CAwQjRxqFwoTCOCI9Y6B_vcCFQAAAAAdAAAAABAD)
+![Esta es una imagen de ejemplo](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.utpl.edu.ec%2Fes%2Fimagen&![image](https://user-images.githubusercontent.com/56032735/120117919-4f322780-c155-11eb-86b1-415562139384.png)
