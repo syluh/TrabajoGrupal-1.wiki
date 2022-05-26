@@ -1,1 +1,1 @@
-![Esta es una imagen de ejemplo](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.utpl.edu.ec%2Fes%2Fimagen&![image](https://user-images.githubusercontent.com/56032735/120117919-4f322780-c155-11eb-86b1-415562139384.png)
+![image](https://user-images.githubusercontent.com/56032735/120117919-4f322780-c155-11eb-86b1-415562139384.png)
