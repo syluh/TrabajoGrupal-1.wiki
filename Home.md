@@ -10,3 +10,5 @@ Una thread es un único flujo de control dentro de un programa. Algunas veces es
 En Java los hilos están encapsulados en la clase Thread. Para crear un hilo tenemos dos posibilidades: Heredar de Thread redefiniendo el método run(). Crear una clase que implemente la interfaz Runnable que nos obliga a definir el método run().
 
 ### Concepto del modelo de actores
+
+Es un modelo conceptual de comunicación concurrente basado en lo que se llaman “actores”. ¿Y qué es un “actor”?, un actor es un proceso computacional con una dirección. Esta dirección es como si tu le enviaras un mensaje al Actor. Es el equivalente a una dirección de correo. Como en el correo, los actores pueden tener diferentes direcciones o una sola dirección. Tu también le puedes asignar una sola dirección a múltiples actores. De esta manera es como puedes escalar tu aplicación para que pueda cumplir los requisitos de tráfico si un actor no es suficiente.
