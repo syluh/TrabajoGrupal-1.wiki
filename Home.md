@@ -11,4 +11,8 @@ En Java los hilos están encapsulados en la clase Thread. Para crear un hilo ten
 
 ### Concepto del modelo de actores
 
-Es un modelo conceptual de comunicación concurrente basado en lo que se llaman “actores”. ¿Y qué es un “actor”?, un actor es un proceso computacional con una dirección. Esta dirección es como si tu le enviaras un mensaje al Actor. Es el equivalente a una dirección de correo. Como en el correo, los actores pueden tener diferentes direcciones o una sola dirección. Tu también le puedes asignar una sola dirección a múltiples actores. De esta manera es como puedes escalar tu aplicación para que pueda cumplir los requisitos de tráfico si un actor no es suficiente.
+ El modelo de actores tiene como objetivo facilitar el diseño de sistemas basados en concurrencia. Se basa en pequeñas entidades llamadas actores que se envían mensajes y se comportan de una manera determinada ante la recepción de cada uno.
+
+Los actores pueden crear otros actores y tienen la capacidad de supervisar a los que crean. La creación de actores sirve para delegar tareas, lo cual es útil para aliviar reponsabilidades y diseñar un buen modelo de actores: hay que intentar que cada uno tenga el menor número de competencias posible, de tal manera que quede claro qué mensajes debe procesar cada actor, cómo deben reaccionar a los mismos y cómo deben manejar errores. Si un actor no sabe cómo manipular un error, entonces deberá pasarle el problema a su supervisor; de esta manera, se consigue que los errores sean manejados por el actor adecuado. 
+
+Para trabajar con el modelo de actores nos ayudaremos de Akka la cual es una biblioteca de código abierto que ayuda a desarrollar fácilmente aplicaciones concurrentes y distribuidas utilizando Java o Scala aprovechando el Modelo Actor.
